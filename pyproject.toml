@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toutou-english"
+version = "1.4.0"
+description = "偷偷学英语 —— 把英语藏进书页里的透明点词阅读器：点击英文单词显示中文释义与音标，再次点击收起"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+full = ["pillow>=10.0.0"]
+
+[project.scripts]
+toutou-english = "toutou_english.console:entrypoint"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["toutou_english*"]
+
+[tool.setuptools.package-data]
+toutou_english = ["assets/*.sqlite3", "assets/*.txt"]

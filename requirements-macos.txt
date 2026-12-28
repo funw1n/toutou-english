@@ -1,0 +1,4 @@
+# 核心仅依赖 Python 标准库与 Tkinter。
+# 推荐安装 Pillow：屏幕取色器使用 ImageGrab，同时用于 JPG/WebP 背景与缩放。
+# 没有 Pillow 时核心阅读、点词查义、PNG/GIF 背景和调色盘仍可用，屏幕取色会提示安装。
+pillow>=10.0.0
